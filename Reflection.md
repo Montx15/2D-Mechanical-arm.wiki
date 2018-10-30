@@ -1,0 +1,4 @@
+With this project we have managed to understand the basics for the programming of an Arduino board.
+Being the first contact with the Arduino through processing language, we think that the assembly as well as the writing of the code has been good. 
+To improve our project, we could synthesize the coding as it is the same 3 servos, only modifying the variables to be read (increase, decrease, aumentar1, Disminuir1, AUMENTAR2, DISMINUIR2) according to the angle that interests change (angle, angulo1, ANGULO2). The installation in the protoboard is easy.
+![](https://github.com/Montx15/2D-Mechanical-arm/blob/master/DSC07810.JPG)
