@@ -1,0 +1,6 @@
+- 20 Cables
+- 6 Resistances of 1K
+- 6 Buttons
+- 1 Protoboard
+- 3 Servos (SG90)
+- 1 Arduino
